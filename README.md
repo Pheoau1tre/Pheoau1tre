@@ -1,24 +1,70 @@
-# 💫 About Me:
-Currently learning Python, SQL, and backend fundamentals.<br><br>Interested in collaborating on small, clean, and beginner-friendly backend projects.<br><br>I enjoy building organized, structured systems with simple logic.<br><br>I like keeping everything neat — code, files, and ideas.
+<div align="center">
 
+[![terminal](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=620&lines=akshay%40github%3A~%24+whoami;%3E+backend+%C2%B7+python+%C2%B7+sql;%3E+open+to+small%2C+clean+collabs)](https://github.com/Pheoau1tre)
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pheoau1tre) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-anilkumar-5945bb368) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Aultress) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@aultress1360) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshayanilkumar2008@gmail.com) 
+`backend learner` · `python` · `sql` · `keeps things neat`
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pheoau1tre&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pheoau1tre&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pheoau1tre&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pheoau1tre&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Pheoau1tre&limit=5&theme=blue_navy&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Pheoau1tre&icon=8&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### `$ whoami`
+
+Hi, I'm **Akshay**. I'm learning Python, SQL, and backend fundamentals.
+I like building organized, structured systems with simple logic — code, files, and ideas kept neat.
+
+### `$ cat stack.toml`
+
+```toml
+[learning]
+python = true
+sql    = true
+
+[backend]
+fundamentals = "in progress"
+
+[tools]
+mysql = true
+git   = true
+gh    = true
+canva = true
+```
+
+### `$ cat focus.md`
+
+```md
+# current focus
+- python + sql backend fundamentals
+- small, clean, beginner-friendly projects
+- structured systems, simple logic, tidy repos
+
+# open to
+- collaboration on clean backend work
+```
+
+### `$ ls ~/links`
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-%230D1117.svg?style=flat-square&logo=Instagram&logoColor=%2339FF14)](https://instagram.com/pheoau1tre)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230D1117.svg?style=flat-square&logo=linkedin&logoColor=%2339FF14)](https://linkedin.com/in/akshay-anilkumar-5945bb368)
+[![Reddit](https://img.shields.io/badge/Reddit-%230D1117.svg?style=flat-square&logo=Reddit&logoColor=%2339FF14)](https://reddit.com/user/Aultress)
+[![YouTube](https://img.shields.io/badge/YouTube-%230D1117.svg?style=flat-square&logo=YouTube&logoColor=%2339FF14)](https://youtube.com/@aultress1360)
+[![Email](https://img.shields.io/badge/Email-%230D1117.svg?style=flat-square&logo=gmail&logoColor=%2339FF14)](mailto:akshayanilkumar2008@gmail.com)
+
+</div>
+
+### `$ stats --user Pheoau1tre`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pheoau1tre&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=Pheoau1tre&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="Streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pheoau1tre&layout=compact&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" alt="Top languages" />
+
+</div>
+
+---
+
+<div align="center"><sub><code>akshay@github:~$ _</code></sub></div>
