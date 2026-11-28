@@ -10,8 +10,11 @@
 
 ### `$ whoami`
 
-Hi, I'm **Akshay**. I'm learning Python, SQL, and backend fundamentals.
-I like building organized, structured systems with simple logic — code, files, and ideas kept neat.
+Hi, I'm **Akshay**. I'm learning Python, SQL, C, and backend fundamentals.
+On the side I tinker with AI tooling — RAG and local agent setups — mostly
+to learn how the pieces fit together.
+I like building organized, structured systems with simple logic — code, files,
+and ideas kept neat.
 
 ### `$ cat stack.toml`
 
@@ -19,9 +22,13 @@ I like building organized, structured systems with simple logic — code, files,
 [learning]
 python = true
 sql    = true
+c      = true
 
 [backend]
 fundamentals = "in progress"
+
+[ai]
+learning = "rag, local agent tooling"
 
 [tools]
 mysql = true
@@ -37,6 +44,7 @@ canva = true
 - python + sql backend fundamentals
 - small, clean, beginner-friendly projects
 - structured systems, simple logic, tidy repos
+- ai tooling: rag + local agent setup (learning)
 
 # open to
 - collaboration on clean backend work
