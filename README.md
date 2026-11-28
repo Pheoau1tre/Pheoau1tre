@@ -1,8 +1,8 @@
 <div align="center">
 
-[![terminal](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=620&lines=akshay%40github%3A~%24+whoami;%3E+backend+%C2%B7+python+%C2%B7+sql;%3E+open+to+small%2C+clean+collabs)](https://github.com/Pheoau1tre)
+[![terminal](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=620&lines=akshay%40github%3A~%24+whoami;%3E+developer+%C2%B7+ai+tooling;%3E+open+to+contributing)](https://github.com/Pheoau1tre)
 
-`backend learner` · `python` · `sql` · `keeps things neat`
+`developer` · `ai tooling` · `backend` · `keeps things neat`
 
 </div>
 
@@ -10,30 +10,21 @@
 
 ### `$ whoami`
 
-Hi, I'm **Akshay**. I'm learning Python, SQL, C, and backend fundamentals.
-On the side I tinker with AI tooling — RAG and local agent setups — mostly
-to learn how the pieces fit together.
-I like building organized, structured systems with simple logic — code, files,
-and ideas kept neat.
+Developer exploring AI setup, RAG, and local agents. I build structured systems
+with simple logic. Looking to contribute to open source and beginner-friendly work.
 
 ### `$ cat stack.toml`
 
 ```toml
-[learning]
-python = true
-sql    = true
-c      = true
-
-[backend]
-fundamentals = "in progress"
-
-[ai]
-learning = "rag, local agent tooling"
+[interests]
+ai-setup = "rag, local agents"
+backend  = true
+systems  = "structured, simple logic"
 
 [tools]
-mysql = true
 git   = true
 gh    = true
+mysql = true
 canva = true
 ```
 
@@ -41,13 +32,12 @@ canva = true
 
 ```md
 # current focus
-- python + sql backend fundamentals
 - small, clean, beginner-friendly projects
 - structured systems, simple logic, tidy repos
-- ai tooling: rag + local agent setup (learning)
+- ai setup: rag + local agents
 
 # open to
-- collaboration on clean backend work
+- open source and beginner-friendly contributions
 ```
 
 ### `$ ls ~/links`
